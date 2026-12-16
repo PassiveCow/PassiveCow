@@ -1,4 +1,4 @@
-![DK / passivecow](assets/passivecow-banner-terminal.png)
+![DK / passivecow](assets/passivecow-banner-pasture.png)
 
 <!--
 **PassiveCow/PassiveCow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
